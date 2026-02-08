@@ -1,0 +1,60 @@
+{
+  "aggregateRating": {
+    "bestRating": null,
+    "ratingValue": 4.6,
+    "reviewCount": 205499,
+    "worstRating": null
+  },
+  "availability": "in_stock",
+  "brand": "Apple",
+  "category": "mobile",
+  "currency": "INR",
+  "description": "Buy Apple iPhone 16 online at best price with offers in India. Apple iPhone 16 (Black, 128 GB) features and specifications include 128 GB ROM, 48 MP back camera and 12 MP front camera. Compare iPhone 16 by price and performance to shop at Flipkart",
+  "features": [],
+  "images": [
+    {
+      "alt_text": "Apple",
+      "url": "https://rukminim1.flixcart.com/image/1500/1500/xif0q/mobile/n/q/h/-original-imahgfmzjj8gtqbc.jpeg?q=70"
+    },
+    {
+      "alt_text": "",
+      "url": "https://rukminim1.flixcart.com/image/1500/1500/xif0q/mobile/x/k/m/-original-imahfvx37fmsbhhr.jpeg?q=70"
+    },
+    {
+      "alt_text": "",
+      "url": "https://rukminim1.flixcart.com/image/1500/1500/xif0q/mobile/v/o/i/-original-imahfvx3nmenzzsy.jpeg?q=70"
+    },
+    {
+      "alt_text": "",
+      "url": "https://rukminim1.flixcart.com/image/1500/1500/xif0q/mobile/0/f/y/-original-imahfvx3dgzhzcje.jpeg?q=70"
+    },
+    {
+      "alt_text": "",
+      "url": "https://rukminim1.flixcart.com/image/1500/1500/xif0q/mobile/j/o/f/-original-imahfvx3gfzzy2uk.jpeg?q=70"
+    }
+  ],
+  "name": "Apple iPhone 16 (Black, 128 GB)",
+  "preDiscountPrice": null,
+  "price": 64900,
+  "productId": "MOBH4DQFG8NKFRDY",
+  "reviews": [],
+  "seller": {
+    "name": null,
+    "rating": null,
+    "url": null
+  },
+  "serialNumbers": [
+    {
+      "type": "SKU",
+      "value": "MOBH4DQFG8NKFRDY"
+    }
+  ],
+  "specifications": [
+    {
+      "key": "Color",
+      "value": "Black"
+    }
+  ],
+  "url": "https://www.flipkart.com/apple-iphone-16-black-128-gb/p/itmb07d67f995271",
+  "videos": []
+}

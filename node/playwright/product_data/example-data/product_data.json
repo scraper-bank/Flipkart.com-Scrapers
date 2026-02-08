@@ -1,0 +1,427 @@
+{
+  "aggregateRating": {
+    "bestRating": 5,
+    "ratingValue": 4.6,
+    "reviewCount": 6579,
+    "worstRating": 1
+  },
+  "availability": "in_stock",
+  "brand": "Apple",
+  "category": "mobile",
+  "currency": "INR",
+  "description": "iPhone 16. Built for Apple Intelligence. Featuring Camera Control. 48 MP Fusion camera. Five vibrant colours. And A18 chip.",
+  "features": [
+    "128 GB ROM",
+    "15.49 cm (6.1 inch) Super Retina XDR Display",
+    "48MP + 12MP | 12MP Front Camera",
+    "A18 Chip, 6 Core Processor Processor"
+  ],
+  "images": [
+    {
+      "altText": "Apple iPhone 16 (Black, 128 GB)",
+      "url": "http://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/n/q/h/-original-imahgfmzjj8gtqbc.jpeg?q=70"
+    },
+    {
+      "altText": "",
+      "url": "http://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/x/k/m/-original-imahfvx37fmsbhhr.jpeg?q=70"
+    },
+    {
+      "altText": "",
+      "url": "http://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/v/o/i/-original-imahfvx3nmenzzsy.jpeg?q=70"
+    },
+    {
+      "altText": "",
+      "url": "http://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/0/f/y/-original-imahfvx3dgzhzcje.jpeg?q=70"
+    },
+    {
+      "altText": "",
+      "url": "http://rukmini1.flixcart.com/image/1500/1500/xif0q/mobile/j/o/f/-original-imahfvx3gfzzy2uk.jpeg?q=70"
+    }
+  ],
+  "name": "Apple iPhone 16 (Black, 128 GB)",
+  "preDiscountPrice": 69900,
+  "price": 64900,
+  "productId": "MOBH4DQFG8NKFRDY",
+  "reviews": [
+    {
+      "author": "Rajdip Ganguli",
+      "content": "Absolute BeautyREAD MORE",
+      "date": "3 months ago",
+      "rating": 5,
+      "title": "Fabulous!"
+    },
+    {
+      "author": "Flipkart Customer",
+      "content": "Super and cool photoREAD MORE",
+      "date": "11 months ago",
+      "rating": 5,
+      "title": "Mind-blowing purchase"
+    },
+    {
+      "author": "Raj  Vishwakarma",
+      "content": "Nice onesREAD MORE",
+      "date": "4 months ago",
+      "rating": 5,
+      "title": "Fabulous!"
+    },
+    {
+      "author": "Amit Kumar Chaudhary",
+      "content": "SatisfiedREAD MORE",
+      "date": "9 months ago",
+      "rating": 5,
+      "title": "Super!"
+    },
+    {
+      "author": "Taksh Kirar",
+      "content": "Such an great experienceREAD MORE",
+      "date": "3 months ago",
+      "rating": 5,
+      "title": "Terrific"
+    },
+    {
+      "author": "Aman  Kulshrestha",
+      "content": "Brilliant Camera with unbeatable video performance.Tip-top performance from the A18 Chip.Literally Apple's best value offering.READ MORE",
+      "date": "3 months ago",
+      "rating": 5,
+      "title": "Mind-blowing purchase"
+    },
+    {
+      "author": "Pranesha Mahajan",
+      "content": "Great phoneREAD MORE",
+      "date": "4 months ago",
+      "rating": 5,
+      "title": "Highly recommended"
+    },
+    {
+      "author": "Swagatika Hota",
+      "content": "such a beautiful color 🩷🥺😍READ MORE",
+      "date": "4 months ago",
+      "rating": 5,
+      "title": "Wonderful"
+    },
+    {
+      "author": "Ravi Arya",
+      "content": "I love it ❤️❤️READ MORE",
+      "date": "Jan, 2025",
+      "rating": 5,
+      "title": "Mind-blowing purchase"
+    },
+    {
+      "author": "Puja Mandal",
+      "content": "Super 💫READ MORE",
+      "date": "3 months ago",
+      "rating": 4,
+      "title": "Pretty good"
+    },
+    {
+      "author": "",
+      "content": "",
+      "date": "",
+      "rating": 0,
+      "title": ""
+    }
+  ],
+  "seller": {
+    "name": "TrueComRetail",
+    "rating": 4.5,
+    "url": ""
+  },
+  "serialNumbers": [
+    {
+      "type": "SKU",
+      "value": "MOBH4DQFG8NKFRDY"
+    }
+  ],
+  "specifications": [
+    {
+      "key": "Smartphone",
+      "value": "Yes"
+    },
+    {
+      "key": "SIM Size",
+      "value": "Nano Sim + eSIM"
+    },
+    {
+      "key": "Graphics PPI",
+      "value": "460 PPI"
+    },
+    {
+      "key": "Sensors",
+      "value": "Face ID, Barometer, High Dynamic Range Gyro, High-G Accelerometer, Proximity Sensor, Dual Ambient Light Sensors"
+    },
+    {
+      "key": "Supported Languages",
+      "value": "English (Australia, UK, US), Chinese (Simplified, Traditional, Traditional - Hong Kong), French (Canada, France), German, Italian, Japanese, Korean, Spanish (Latin America, Spain), Arabic, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Finnish, Greek, Hebrew, Hindi, Hungarian, Indonesian, Kazakh, Malay, Norwegian, Polish, Portuguese (Brazil, Portugal), Romanian, Russian, Slovak, Swedish, Thai, Turkish, Ukrainian, Vietnamese"
+    },
+    {
+      "key": "Browser",
+      "value": "Safari"
+    },
+    {
+      "key": "Other Features",
+      "value": "Aluminium Design, Latest Generation Ceramic Shield Front, Colour Infused Glass Back, Rated IP68 (Maximum Depth of 6 Metres Upto 30 Minutes) Under IEC Standard 60529, New 16 Core Neural Engine, Enabled by TrueDepth Camera for Facial Recognition, Apple Pay, Apple Card, Emergency SOS via Satellite, Crash Detection, Roadside Assistance via Satellite, Messages via Satellite, Find My via Satellite, 5G (sub 6 GHz and mmWave) with 4x4 MIMO, Gigabit LTE with 4x4 MIMO and LAA, 2x2 MIMO, Second Generation Ultra Wideband Chip, Thread Networking Technology, NFC with Reader Mode, Express Cards with Power Reserve, FaceTime Video Calling Over Cellular or Wi?Fi, FaceTime HD (1080p) Video Calling Over 5G or Wi Fi, Share Experiences like Movies, TV, Music and Other Apps in a FaceTime Call with SharePlay, Screen Sharing, Portrait Mode in FaceTime Video, Spatial Audio, Voice Isolation and Wide Spectrum Microphone Modes, Zoom with Rear Facing Camera, FaceTime Audio, Voice Over LTE (VoLTE), Wi Fi Calling, Voice Isolation and Wide Spectrum Microphone Modes, Spatial Audio Playback, User Configurable Maximum Volume Limit, Supported Formats Include HEVC, H.264 and AV1, HDR with Dolby Vision, HDR10+/HDR10 and HLG, Upto 4K HDR AirPlay for Mirroring, Photos, and Video Out to Apple TV (2nd Generation or Later) or AirPlay Enabled Smart TV, Video Mirroring and Video Out Support: Upto 4K HDR Through Native DisplayPort Output Over USB-C or USB-C Digital AV Adapter (Model A2119, Adapter Sold Separately), USB-C Connector with Support For: Charging, DisplayPort, USB 2 (Upto 480Mb/s), Built-in Rechargeable Lithium-ion Battery, MagSafe Wireless Charging Upto 25W with 30W Adapter or Higher, Qi2 Wireless Charging Upto 15W, Qi Wireless Charging Upto 7.5W, Fast Charge Capable: Upto 50% Charge in Around 30 minutes with 20W Adapter or Higher Paired with USB?C Charging Cable, or 30W Adapter or Higher Paired with MagSafe Charger (All Available Separately), MagSafe: Wireless Charging Upto 25W with 30W Adapter or Higher, Magnet Array, Alignment Magnet, Accessory Identification NFC, Magnetometer, Accessibility: VoiceOver, Zoom, Magnifier, Voice Control, Switch Control, AssistiveTouch, Eye Tracking, RTT and TTY Support, Closed Captions, Live Captions, Personal Voice, Live Speech, Type to Siri, Vocal Shortcuts, Spoken Content, Rating for Hearing Aids: Hearing Aid Compatible, System Requirements: Apple ID (Required for Some Features), Internet Access, Syncing to a Mac or PC Requires: macOS Catalina 10.15 or Later Using the Finder, macOS High Sierra 10.13 to macOS Mojave 10.14.6 Using iTunes 12.9 or Later, Windows 10 or Later Using iTunes 12.12.10 or Later (Free Download From itunes.com/uk)"
+    },
+    {
+      "key": "Important Apps",
+      "value": "Apple Store, App Store, Books, Calculator, Calendar, Camera, Clips, Clock, Compass, Contacts, FaceTime, Files, Find My, Fitness, Freeform, GarageBand, Health, Home, iMovie, iTunes Store, Keynote, Magnifier, Mail, Maps, Measure, Messages, Music, News, Notes, Numbers, Pages, Passwords, Phone, Photos, Podcasts, Reminders, Safari, Settings, Shortcuts, Stocks, Tips, Translate, TV, Voice Memos, Wallet, Watch, Weather"
+    },
+    {
+      "key": "GPS Type",
+      "value": "GPS, GLONASS, GALILEO, QZSS, BEIDOU, Digital Compass, Wi?Fi, Cellular, iBeacon Micro Location"
+    },
+    {
+      "key": "Warranty Summary",
+      "value": "1 year warranty for phone and 1 year warranty for in Box Accessories."
+    },
+    {
+      "key": "Domestic Warranty",
+      "value": "1 Year"
+    },
+    {
+      "key": "Warranty Period",
+      "value": "1 Year"
+    },
+    {
+      "key": "Audio Formats",
+      "value": "AAC, APAC, MP3, Apple Lossless, FLAC, Dolby Digital, Dolby Digital Plus, and Dolby Atmos"
+    },
+    {
+      "key": "Video Formats",
+      "value": "HEVC, H.264"
+    },
+    {
+      "key": "Brand",
+      "value": "Apple"
+    },
+    {
+      "key": "In The Box",
+      "value": "Handset, USB C Charge Cable (1m), Documentation"
+    },
+    {
+      "key": "Model Number",
+      "value": "MYE73HN/A"
+    },
+    {
+      "key": "Model Name",
+      "value": "iPhone 16"
+    },
+    {
+      "key": "Color",
+      "value": "Black"
+    },
+    {
+      "key": "Browse Type",
+      "value": "Smartphones"
+    },
+    {
+      "key": "SIM Type",
+      "value": "Dual Sim(Nano + eSIM)"
+    },
+    {
+      "key": "Hybrid Sim Slot",
+      "value": "No"
+    },
+    {
+      "key": "Touchscreen",
+      "value": "Yes"
+    },
+    {
+      "key": "OTG Compatible",
+      "value": "No"
+    },
+    {
+      "key": "Sound Enhancements",
+      "value": "Built-in Stereo Speaker"
+    },
+    {
+      "key": "Notch Design",
+      "value": "Punch Hole"
+    },
+    {
+      "key": "Headset Present",
+      "value": "No"
+    },
+    {
+      "key": "Dolby Speakers",
+      "value": "Yes"
+    },
+    {
+      "key": "Phablet",
+      "value": "No"
+    },
+    {
+      "key": "Video Call Support",
+      "value": "Yes"
+    },
+    {
+      "key": "Speaker Phone",
+      "value": "Yes"
+    },
+    {
+      "key": "Width",
+      "value": "71.6 mm (7.16 cm)"
+    },
+    {
+      "key": "Depth",
+      "value": "7.8 mm (0.78 cm)"
+    },
+    {
+      "key": "Height",
+      "value": "147.6 mm (14.76 cm)"
+    },
+    {
+      "key": "Weight",
+      "value": "170 g"
+    },
+    {
+      "key": "Display Size",
+      "value": "15.49 cm (6.1 inch)"
+    },
+    {
+      "key": "Resolution",
+      "value": "2556 x 1179 Pixels"
+    },
+    {
+      "key": "Resolution Type",
+      "value": "Super Retina XDR Display"
+    },
+    {
+      "key": "GPU",
+      "value": "New 5 Core"
+    },
+    {
+      "key": "Display Type",
+      "value": "All Screen OLED Display"
+    },
+    {
+      "key": "Other Display Features",
+      "value": "Dynamic Island, HDR Display, True Tone, Wide Colour (P3), Haptic Touch, Contrast Ratio: 2,000,000:1 (Typical), 1,000 nits Max Brightness (Typical), 1,600 nits Peak Brightness (HDR), 2,000 nits Peak Brightness (Outdoor), 1 nits Minimum Brightness, Fingerprint Resistant Oleophobic Coating, Support for Display of Multiple Languages and Characters Simultaneously"
+    },
+    {
+      "key": "Operating System",
+      "value": "iOS 18"
+    },
+    {
+      "key": "Processor Brand",
+      "value": "Apple"
+    },
+    {
+      "key": "Processor Type",
+      "value": "A18 Chip, 6 Core Processor"
+    },
+    {
+      "key": "Processor Core",
+      "value": "Hexa Core"
+    },
+    {
+      "key": "Operating Frequency",
+      "value": "5G FDD NR (Bands n1, n2, n3, n5, n7, n8, n12, n14, n20, n25, n26, n28, n29, n30, n66, n70, n71, n75, n76), 5G TDD NR (Bands n38, n40, n41, n48, n53, n77, n78, n79), 5G NR mmWave (Bands n258, n260, n261), 4G LTE FDD (B1, B2, B3, B4, B5, B7, B8, B12, B13, B14, B17, B18, B19, B20, B25, B26, B28, B29, B30, B32, B66, B71), 4G LTE TDD (B34, B38, B39, B40, B41, B42, B48, B53), 3G UMTS/HSPA+/DC?HSDPA (850 MHz, 900 MHz, 1700 MHz/2100 MHz, 1900 MHz, 2100 MHz), 2G GSM/EDGE (850 MHz , 900 MHz, 1800 MHz, 1900 MHz)"
+    },
+    {
+      "key": "Internal Storage",
+      "value": "128 GB"
+    },
+    {
+      "key": "Primary Camera Available",
+      "value": "Yes"
+    },
+    {
+      "key": "Primary Camera",
+      "value": "48MP + 12MP"
+    },
+    {
+      "key": "Primary Camera Features",
+      "value": "Dual Camera Setup: 48MP Fusion Camera (Focal Length: 26mm, f/1.6 Aperture, Sensor Shift Optical Image Stabilisation, 100% Focus Pixels, Support for Super-High-Resolution Photos (24MP and 48MP)) + 12MP Ultra Wide Camera (Focal Length: 13mm, f/2.4 Aperture, FOV: 120 Degree, 100% Focus Pixels), 2x Optical Zoom-in, 2x Optical Zoom Out, 4x Optical Zoom Range, Camera Control, Sapphire Crystal Lens Cover, Camera Features: Photonic Engine, Deep Fusion, Smart HDR 5, Next Generation Portraits with Focus and Depth Control, Portrait Lighting with Six Effects, Night Mode, Panorama (Upto 63MP), Latest Generation Photographic Styles, Spatial Photos, Macro Photography, Wide Color Capture for Photos and Live Photos, Lens Correction (Ultra Wide), Advanced Red Eye Correction, Auto Image Stabilization, Burst Mode, Photo Geotagging, Image Formats Captured: HEIF and JPEG"
+    },
+    {
+      "key": "Optical Zoom",
+      "value": "Yes"
+    },
+    {
+      "key": "Secondary Camera Available",
+      "value": "Yes"
+    },
+    {
+      "key": "Secondary Camera",
+      "value": "12MP Front Camera"
+    },
+    {
+      "key": "Secondary Camera Features",
+      "value": "12MP TrueDepth Camera Setup: (f/1.9 Aperture), Camera Feature: Autofocus with Focus Pixels, Photonic Engine, Deep Fusion, Smart HDR 5, Next Generation Portraits with Focus and Depth Control, Portrait Lighting with Six Effects, Animoji and Memoji, Night Mode, Photographic Styles, Wide Colour Capture for Photos and Live Photos, Lens Correction, Auto Image Stabilisation, Burst Mode, 4K Dolby Video Recording at 24 fps, 25 fps, 30 fps or 60 fps, 1080p Dolby Vision Video Recording at 25 fps, 30 fps or 60 fps, Cinematic Mode Upto 4K Dolby Vision at 30 fps, Slo Mo Video Support for 1080p at 120 fps, Timelapse Video With Stabilization, Night Mode Timelapse, QuickTake Video Upto 4K at 60 fps in Dolby Vision, Cinematic Video Stabilization (4K, 1080p, and 720p), Spatial Audio and Stereo Recording"
+    },
+    {
+      "key": "Flash",
+      "value": "Rear: True Tone Flash | Front: Retina Flash"
+    },
+    {
+      "key": "HD Recording",
+      "value": "Yes"
+    },
+    {
+      "key": "Full HD Recording",
+      "value": "Yes"
+    },
+    {
+      "key": "Video Recording",
+      "value": "Yes"
+    },
+    {
+      "key": "Video Recording Resolution",
+      "value": "Rear Camera: 4K (at 24 fps/ 25 fps/ 30 fps/ 60 fps), 1080P (at 240p /120 fps/60 fps/30 fps/ 25 fps), 720P (at 30 fps) | Front Camera: 4K (at 24 fps/ 25 fps/ 30 fps/ 60 fps), 1080P (at 120 fps/60 fps/30 fps/ 25 fps)"
+    },
+    {
+      "key": "Digital Zoom",
+      "value": "10X"
+    },
+    {
+      "key": "Frame Rate",
+      "value": "240 fps, 120 fps, 60 fps, 30 fps, 25 fps, 24 fps"
+    },
+    {
+      "key": "Dual Camera Lens",
+      "value": "Primary Camera"
+    },
+    {
+      "key": "Network Type",
+      "value": "5G, 4G VOLTE, 4G, 3G, 2G"
+    },
+    {
+      "key": "Supported Networks",
+      "value": "5G, 4G VoLTE, 4G LTE, UMTS, GSM"
+    },
+    {
+      "key": "Internet Connectivity",
+      "value": "5G, 4G, 3G, Wi-Fi, EDGE"
+    },
+    {
+      "key": "Bluetooth Support",
+      "value": "Yes"
+    },
+    {
+      "key": "Bluetooth Version",
+      "value": "v5.3"
+    },
+    {
+      "key": "Wi-Fi",
+      "value": "Yes"
+    },
+    {
+      "key": "Wi-Fi Version",
+      "value": "Wi?Fi 7 (802.11be)"
+    },
+    {
+      "key": "NFC",
+      "value": "Yes"
+    },
+    {
+      "key": "Map Support",
+      "value": "Yes"
+    },
+    {
+      "key": "GPS Support",
+      "value": "Yes"
+    }
+  ],
+  "url": "https://www.flipkart.com/apple-iphone-16-black-128-gb/p/itmb07d67f995271",
+  "videos": []
+}
